@@ -9147,6 +9147,15 @@
       "reason": "bootstrap",
       "marked_at": "2026-10-02T13:12:09.398216+00:00"
     },
+    "gamescoop\t4c3dcd36-e85a-11f1-8d66-5fedb068e206": {
+      "show_id": "gamescoop",
+      "guid": "4c3dcd36-e85a-11f1-8d66-5fedb068e206",
+      "title": "Game Scoop! Presents: The 100 Questions Challenge (2026)",
+      "pub_date": "2026-11-26T16:00:00+00:00",
+      "reason": "published",
+      "marked_at": "2026-11-27T00:43:26.230654+00:00",
+      "slug": "2026-11-27-game-scoop-presents-the-100-questions-challenge-2026"
+    },
     "gamescoop\t4cd16e16-7ba0-11ef-8d0e-a3f84df53fa9": {
       "show_id": "gamescoop",
       "guid": "4cd16e16-7ba0-11ef-8d0e-a3f84df53fa9",

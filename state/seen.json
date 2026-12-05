@@ -7265,6 +7265,15 @@
       "marked_at": "2026-10-23T19:58:33.890661+00:00",
       "slug": "2026-10-23-start-saving-now-next-gen-starts-in-2028-next-gen-console-watch"
     },
+    "consolewatch\tc15d9c92-eeac-11f1-af73-677b0bb5dc81": {
+      "show_id": "consolewatch",
+      "guid": "c15d9c92-eeac-11f1-af73-677b0bb5dc81",
+      "title": "We Predict What Will Be Revealed at The Game Awards 2026 - Next-Gen Console Watch",
+      "pub_date": "2026-12-04T14:00:00+00:00",
+      "reason": "published",
+      "marked_at": "2026-12-05T00:14:10.210999+00:00",
+      "slug": "2026-12-04-we-predict-what-will-be-revealed-at-the-game-awards-2026-next-gen-cons"
+    },
     "consolewatch\tc5be3d88-ecdb-11f0-bb1b-7704f39ffda7": {
       "show_id": "consolewatch",
       "guid": "c5be3d88-ecdb-11f0-bb1b-7704f39ffda7",
@@ -9010,6 +9019,15 @@
       "pub_date": "2018-02-22T00:47:16+00:00",
       "reason": "bootstrap",
       "marked_at": "2026-10-02T13:12:09.398216+00:00"
+    },
+    "gamescoop\t453769dc-f00e-11f1-a14f-7751beaf0261": {
+      "show_id": "gamescoop",
+      "guid": "453769dc-f00e-11f1-a14f-7751beaf0261",
+      "title": "Game Scoop! 881: GTA 6 Feels 10 Years Ahead of Its Time",
+      "pub_date": "2026-12-04T18:30:00+00:00",
+      "reason": "published",
+      "marked_at": "2026-12-05T00:14:10.210999+00:00",
+      "slug": "2026-12-05-game-scoop-881-gta-6-feels-10-years-ahead-of-its-time"
     },
     "gamescoop\t45b8ab98e6140aba41cf4cf5f7d2d633": {
       "show_id": "gamescoop",
@@ -26981,6 +26999,15 @@
       "pub_date": "2025-06-20T16:45:00+00:00",
       "reason": "bootstrap",
       "marked_at": "2026-10-02T13:12:09.398216+00:00"
+    },
+    "opp\t9bf992e0-e101-4f25-9baf-9d332c9dc2f1": {
+      "show_id": "opp",
+      "guid": "9bf992e0-e101-4f25-9baf-9d332c9dc2f1",
+      "title": "Episode 554: Hard Mode",
+      "pub_date": "2026-12-04T14:45:00+00:00",
+      "reason": "published",
+      "marked_at": "2026-12-05T00:14:10.210999+00:00",
+      "slug": "2026-12-04-episode-554-hard-mode"
     },
     "opp\t9ca5bc17-e997-48c3-999b-b8999b596c3b": {
       "show_id": "opp",

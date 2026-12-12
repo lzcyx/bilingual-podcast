@@ -1,6 +1,31 @@
 [
   {
     "show_id": "gamescoop",
+    "guid": "49e98590-f5f0-11f1-859f-dbda3ca5a220",
+    "show": "Game Scoop!",
+    "title": "Return of the Jedi (and BioShock!)",
+    "episode": "882",
+    "pub_date": "2026-12-12T06:16:00+00:00",
+    "duration_sec": 4774,
+    "audio_mode": "offline",
+    "dynamic_ads": true,
+    "html_url": "https://lzcyx.github.io/bilingual-podcast/episodes/gamescoop/2026-12-12-game-scoop-882-return-of-the-jedi-and-bioshock.html",
+    "cover_url": "https://lzcyx.github.io/bilingual-podcast/covers/gamescoop/2026-12-12-game-scoop-882-return-of-the-jedi-and-bioshock.jpg",
+    "size_bytes": 25804858,
+    "speakers": [
+      "Ad",
+      "Daemon Hatfield",
+      "Nick Limon",
+      "Sam Claiborne",
+      "Justin Davis"
+    ],
+    "revision": "23f14e89371b",
+    "created_at": "2026-12-12T09:33:49.688639+00:00",
+    "archived": false,
+    "poll_url": ""
+  },
+  {
+    "show_id": "gamescoop",
     "guid": "453769dc-f00e-11f1-a14f-7751beaf0261",
     "show": "Game Scoop!",
     "title": "GTA 6 Feels 10 Years Ahead of Its Time",
@@ -673,7 +698,7 @@
     ],
     "revision": "7830232fce47",
     "created_at": "2026-10-09T21:14:26.219085+00:00",
-    "archived": false,
+    "archived": true,
     "poll_url": ""
   },
   {
@@ -721,7 +746,7 @@
     ],
     "revision": "2d764a2c48f3",
     "created_at": "2026-10-09T21:14:26.219085+00:00",
-    "archived": false,
+    "archived": true,
     "poll_url": ""
   },
   {
@@ -746,7 +771,7 @@
     ],
     "revision": "8031bd9eb97f",
     "created_at": "2026-10-06T21:54:18.179343+00:00",
-    "archived": false,
+    "archived": true,
     "poll_url": ""
   },
   {

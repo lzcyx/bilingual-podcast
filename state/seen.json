@@ -6867,6 +6867,15 @@
       "reason": "bootstrap",
       "marked_at": "2026-10-02T13:12:09.398216+00:00"
     },
+    "consolewatch\t3bd00ee8-f811-11f1-bd46-2ff7919b5721": {
+      "show_id": "consolewatch",
+      "guid": "3bd00ee8-f811-11f1-bd46-2ff7919b5721",
+      "title": "The First Annual Next-Gen Awards - Next-Gen Console Watch",
+      "pub_date": "2026-12-18T14:00:00+00:00",
+      "reason": "published",
+      "marked_at": "2026-12-18T21:07:46.881707+00:00",
+      "slug": "2026-12-18-the-first-annual-next-gen-awards-next-gen-console-watch"
+    },
     "consolewatch\t3c543e86-81e2-11ef-908d-7fa65e9b64b2": {
       "show_id": "consolewatch",
       "guid": "3c543e86-81e2-11ef-908d-7fa65e9b64b2",
@@ -15773,6 +15782,15 @@
       "pub_date": "2020-12-11T14:09:36+00:00",
       "reason": "bootstrap",
       "marked_at": "2026-10-02T13:12:09.398216+00:00"
+    },
+    "ignuk\t5a2414cc-fae4-11f1-bdd8-67973fe0d84d": {
+      "show_id": "ignuk",
+      "guid": "5a2414cc-fae4-11f1-bdd8-67973fe0d84d",
+      "title": "IGN UK Podcast 869: GTA 6 and Christmas Crisps",
+      "pub_date": "2026-12-18T14:32:00+00:00",
+      "reason": "published",
+      "marked_at": "2026-12-18T21:07:46.881707+00:00",
+      "slug": "2026-12-18-ign-uk-podcast-869-gta-6-and-christmas-crisps"
     },
     "ignuk\t5a37ea199e51452f8f7b3bd5f04cb45c": {
       "show_id": "ignuk",
@@ -26944,6 +26962,15 @@
       "pub_date": "2026-04-10T16:45:00+00:00",
       "reason": "bootstrap",
       "marked_at": "2026-10-02T13:12:09.398216+00:00"
+    },
+    "opp\t7441eb85-3008-45d0-a2bd-41129698cf32": {
+      "show_id": "opp",
+      "guid": "7441eb85-3008-45d0-a2bd-41129698cf32",
+      "title": "Episode 555: GOTY and Holiday Cheer",
+      "pub_date": "2026-12-18T18:05:00+00:00",
+      "reason": "published",
+      "marked_at": "2026-12-18T21:07:46.881707+00:00",
+      "slug": "2026-12-19-episode-555-goty-and-holiday-cheer"
     },
     "opp\t77d6a145-1be0-485c-a449-deb4067dfd76": {
       "show_id": "opp",

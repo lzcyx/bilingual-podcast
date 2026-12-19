@@ -1,5 +1,28 @@
 [
   {
+    "show_id": "gamescoop",
+    "guid": "974116d8-fb26-11f1-8447-33f29801524f",
+    "show": "Game Scoop!",
+    "title": "The 2026 Daemie Awards",
+    "episode": "883",
+    "pub_date": "2026-12-18T21:13:00+00:00",
+    "duration_sec": 4852,
+    "audio_mode": "offline",
+    "dynamic_ads": true,
+    "html_url": "https://lzcyx.github.io/bilingual-podcast/episodes/gamescoop/2026-12-19-game-scoop-883-the-2026-daemie-awards.html",
+    "cover_url": "https://lzcyx.github.io/bilingual-podcast/covers/gamescoop/2026-12-19-game-scoop-883-the-2026-daemie-awards.jpg",
+    "size_bytes": 26263141,
+    "speakers": [
+      "Ad",
+      "Daemon Hatfield",
+      "Sam Claiborne"
+    ],
+    "revision": "4d7a9f7542bf",
+    "created_at": "2026-12-19T05:18:59.754457+00:00",
+    "archived": false,
+    "poll_url": ""
+  },
+  {
     "show_id": "opp",
     "guid": "7441eb85-3008-45d0-a2bd-41129698cf32",
     "show": "Official PlayStation Podcast",
